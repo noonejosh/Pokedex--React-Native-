@@ -1,17 +1,17 @@
-#📱 Pokedex App (React Native + PokéAPI)
+# 📱 Pokedex App (React Native + PokéAPI)
 
 A sleek and responsive mobile app built with React Native and Expo that displays Pokémon data using the [PokéAPI](https://pokeapi.co). Browse Pokémon on the home screen and dive into detailed stats with a single tap.
 
-🚀 Features
+## 🚀 Features
 
-⦁	🏠 Home Screen
+### ⦁	🏠 Home Screen
 
 	- 🔍 Search bar to find Pokémon by name
 	- 🧪 Type category filter (e.g., Fire, Water, Grass)
 
 	- 🖼️ Scrollable list of Pokémon with names and sprites
 
-⦁	📄 Details Screen
+### ⦁	📄 Details Screen
 
 	- 🧬 Types
 
@@ -21,7 +21,7 @@ A sleek and responsive mobile app built with React Native and Expo that displays
 
 	- 🕹️ Moves
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 | Technology     | Purpose                          |
 |----------------|----------------------------------|
@@ -31,12 +31,12 @@ A sleek and responsive mobile app built with React Native and Expo that displays
 | PokéAPI        | Pokémon data source              |
 | React Navigation | Screen transitions             |
 
-📦 Installation
+### 📦 Installation
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/pokedex-app.git
-cd pokedex-app
+git clone https://github.com/noonejosh/Pokedex--React-Native-.git
+cd Pokedex--React-Native-
 
 # Install dependencies
 npm install
