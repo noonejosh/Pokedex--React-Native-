@@ -1,4 +1,4 @@
-📱 Pokedex App (React Native + PokéAPI)
+#📱 Pokedex App (React Native + PokéAPI)
 
 A sleek and responsive mobile app built with React Native and Expo that displays Pokémon data using the [PokéAPI](https://pokeapi.co). Browse Pokémon on the home screen and dive into detailed stats with a single tap.
 
